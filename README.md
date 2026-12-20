@@ -1,5 +1,7 @@
 # ESP32-DevKitC V4 + 5× nRF24L01+ PA+LNA – Trägerplatine (100 × 100 mm)
 
+[English version → README.en.md](README.en.md)
+
 Fertigungsdateien, Stückliste, KiCad-10-Projekt und Dokumentation für eine Labor- und Testplatine:
 Ein **ESP32-DevKitC V4** (38 Pin, WROOM-32E) steuert **fünf nRF24L01+ PA+LNA-Module** (SMA-Antenne),
 dazu **OLED 0,96″ I²C**, **drei Taster** (OK / PREV / NEXT) und eine **USB-C-PD-Stromversorgung**
