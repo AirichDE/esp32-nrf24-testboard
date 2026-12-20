@@ -1,0 +1,7 @@
+alt_alter_stand/
+__pycache__/
+*.lck
+*.kicad_prl
+route_cache.json
+.history/
+_test_*.png
